@@ -1,14 +1,10 @@
 import {Component} from '@angular/core';
-import {UsersComponent} from './components/users-container/users/users.component';
-import {PostsComponent} from './components/posts-container/posts/posts.component';
-import {NgIf} from '@angular/common';
+import {CarContainerComponent} from './components/car-container/car-container.component';
 
 @Component({
   selector: 'app-root',
   imports: [
-    UsersComponent,
-    PostsComponent,
-    NgIf
+    CarContainerComponent
   ],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'

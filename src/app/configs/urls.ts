@@ -2,15 +2,12 @@ import {environment} from '../../environments/environment';
 
 const baseURL = environment.API;
 
-const users = `${baseURL}/users`
-const posts = `${baseURL}/posts`
+const cars = `${baseURL}/cars`
 
 const urls = {
-  users: {
-    base: users
-  },
-  posts: {
-    base: posts
+  cars: {
+    base: cars,
+    byId: (id: number): string => `${cars}/${id}`
   }
 }
 
