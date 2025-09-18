@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import {Component} from '@angular/core';
 import {CarFormComponent} from './car-form/car-form.component';
 import {CarsComponent} from './cars/cars.component';
 
@@ -12,5 +12,9 @@ import {CarsComponent} from './cars/cars.component';
   styleUrl: './car-container.component.css'
 })
 export class CarContainerComponent {
+  trigger: boolean;
 
+  getTrigger(trigger: boolean) {
+    this.trigger = trigger
+  }
 }
